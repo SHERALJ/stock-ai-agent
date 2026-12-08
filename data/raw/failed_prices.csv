@@ -1,2 +1,3 @@
 date,symbol,yahoo_ticker,error
-2026-12-07,HELA,HELA-N0000.CM,CSE missing lastTradedPrice for HELA.N0000
+2026-12-08,HELA,HELA-N0000.CM,CSE missing lastTradedPrice for HELA.N0000
+2026-12-08,SWAD,SWAD-N0000.CM,CSE missing lastTradedPrice for SWAD.N0000
