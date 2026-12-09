@@ -1,3 +1,18 @@
 date,symbol,yahoo_ticker,error
-2026-12-08,HELA,HELA-N0000.CM,CSE missing lastTradedPrice for HELA.N0000
-2026-12-08,SWAD,SWAD-N0000.CM,CSE missing lastTradedPrice for SWAD.N0000
+2026-12-09,CALH,CALH-N0000.CM,CSE missing lastTradedPrice for CALH.N0000
+2026-12-09,CALT,CALT-N0000.CM,CSE missing lastTradedPrice for CALT.N0000
+2026-12-09,COOP,COOP-N0000.CM,CSE missing lastTradedPrice for COOP.N0000
+2026-12-09,CSLK,CSLK-N0000.CM,CSE missing lastTradedPrice for CSLK.N0000
+2026-12-09,EXT,EXT-N0000.CM,CSE missing lastTradedPrice for EXT.N0000
+2026-12-09,FCT,FCT-N0000.CM,CSE missing lastTradedPrice for FCT.N0000
+2026-12-09,HBS,HBS-N0000.CM,CSE missing lastTradedPrice for HBS.N0000
+2026-12-09,HELA,HELA-N0000.CM,CSE missing lastTradedPrice for HELA.N0000
+2026-12-09,HVA,HVA-N0000.CM,CSE missing lastTradedPrice for HVA.N0000
+2026-12-09,INME,INME-N0000.CM,CSE missing lastTradedPrice for INME.N0000
+2026-12-09,JFP,JFP-N0000.CM,CSE missing lastTradedPrice for JFP.N0000
+2026-12-09,LCBF,LCBF-N0000.CM,CSE missing lastTradedPrice for LCBF.N0000
+2026-12-09,LGIL,LGIL-N0000.CM,CSE missing lastTradedPrice for LGIL.N0000
+2026-12-09,LUMX,LUMX-N0000.CM,CSE missing lastTradedPrice for LUMX.N0000
+2026-12-09,MFPE,MFPE-N0000.CM,CSE missing lastTradedPrice for MFPE.N0000
+2026-12-09,PKME,PKME-N0000.CM,CSE missing lastTradedPrice for PKME.N0000
+2026-12-09,SWAD,SWAD-N0000.CM,CSE missing lastTradedPrice for SWAD.N0000
